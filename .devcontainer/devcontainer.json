@@ -1,0 +1,8 @@
+{
+    "name": "InfiniBand Hands-on (ibsim)",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "remoteUser": "student",
+    "postCreateCommand": "cat README.md"
+}

@@ -1,0 +1,723 @@
+# Topology file: generated on Mon Jul 13 13:39:08 2026
+#
+# Initiated from node 0002c90300335a70 port 0002c90300335a71
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf58b
+switchguid=0x2c902004cf588(2c902004cf588)
+Switch	8 "S-0002c902004cf588"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 44 lmc 0
+[1]	"S-0002c902004cf200"[6]		# "Infiniscale-IV Mellanox Technologies" lid 7 4xQDR
+[2]	"S-0002c902004cf1e8"[6]		# "Infiniscale-IV Mellanox Technologies" lid 87 4xQDR
+[8]	"H-e41d2d0300e578f0"[1](e41d2d0300e578f1)		# "nodo35 HCA-1" lid 56 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf5fb
+switchguid=0x2c902004cf5f8(2c902004cf5f8)
+Switch	8 "S-0002c902004cf5f8"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 88 lmc 0
+[1]	"S-0002c902004cdff0"[6]		# "Infiniscale-IV Mellanox Technologies" lid 69 4xQDR
+[2]	"S-0002c902004cf1e8"[5]		# "Infiniscale-IV Mellanox Technologies" lid 87 4xQDR
+[8]	"H-e41d2d0300e596f0"[1](e41d2d0300e596f1)		# "nodo29 HCA-1" lid 57 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf243
+switchguid=0x2c902004cf240(2c902004cf240)
+Switch	8 "S-0002c902004cf240"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 24 lmc 0
+[1]	"S-0002c9020046d300"[6]		# "Infiniscale-IV Mellanox Technologies" lid 6 4xQDR
+[2]	"S-0002c902004cf1e8"[4]		# "Infiniscale-IV Mellanox Technologies" lid 87 4xQDR
+[8]	"H-e41d2d0300e59ec0"[1](e41d2d0300e59ec1)		# "nodo23 HCA-1" lid 41 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cdfeb
+switchguid=0x2c902004cdfe8(2c902004cdfe8)
+Switch	8 "S-0002c902004cdfe8"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 2 lmc 0
+[1]	"S-0002c902004cf1c0"[6]		# "Infiniscale-IV Mellanox Technologies" lid 59 4xQDR
+[2]	"S-0002c902004cf1e8"[3]		# "Infiniscale-IV Mellanox Technologies" lid 87 4xQDR
+[8]	"H-0002c90300335a60"[1](2c90300335a61)		# "nodo11 HCA-1" lid 78 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cdfdb
+switchguid=0x2c902004cdfd8(2c902004cdfd8)
+Switch	8 "S-0002c902004cdfd8"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 64 lmc 0
+[1]	"S-0002c902004ce3c0"[6]		# "Infiniscale-IV Mellanox Technologies" lid 58 4xQDR
+[2]	"S-0002c902004cf1e8"[2]		# "Infiniscale-IV Mellanox Technologies" lid 87 4xQDR
+[8]	"H-e41d2d0300e595a0"[1](e41d2d0300e595a1)		# "nodo17 HCA-1" lid 30 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf593
+switchguid=0x2c902004cf590(2c902004cf590)
+Switch	8 "S-0002c902004cf590"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 48 lmc 0
+[1]	"S-0002c902004cf200"[5]		# "Infiniscale-IV Mellanox Technologies" lid 7 4xQDR
+[2]	"S-0002c902004cf580"[6]		# "Infiniscale-IV Mellanox Technologies" lid 23 4xQDR
+[8]	"H-e41d2d0300e57910"[1](e41d2d0300e57911)		# "nodo34 mlx4_0" lid 9 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf5f3
+switchguid=0x2c902004cf5f0(2c902004cf5f0)
+Switch	8 "S-0002c902004cf5f0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 71 lmc 0
+[1]	"S-0002c902004cdff0"[5]		# "Infiniscale-IV Mellanox Technologies" lid 69 4xQDR
+[2]	"S-0002c902004cf580"[5]		# "Infiniscale-IV Mellanox Technologies" lid 23 4xQDR
+[8]	"H-e41d2d0300e5a6b0"[1](e41d2d0300e5a6b1)		# "nodo28 HCA-1" lid 35 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf24b
+switchguid=0x2c902004cf248(2c902004cf248)
+Switch	8 "S-0002c902004cf248"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 26 lmc 0
+[1]	"S-0002c9020046d300"[5]		# "Infiniscale-IV Mellanox Technologies" lid 6 4xQDR
+[2]	"S-0002c902004cf580"[4]		# "Infiniscale-IV Mellanox Technologies" lid 23 4xQDR
+[8]	"H-e41d2d0300e59710"[1](e41d2d0300e59711)		# "nodo22 HCA-1" lid 10 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf59b
+switchguid=0x2c902004cf598(2c902004cf598)
+Switch	8 "S-0002c902004cf598"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 25 lmc 0
+[1]	"S-0002c902004cf1c0"[5]		# "Infiniscale-IV Mellanox Technologies" lid 59 4xQDR
+[2]	"S-0002c902004cf580"[3]		# "Infiniscale-IV Mellanox Technologies" lid 23 4xQDR
+[8]	"H-0002c9030032f640"[1](2c9030032f641)		# "nodo10 HCA-1" lid 76 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cdf5b
+switchguid=0x2c902004cdf58(2c902004cdf58)
+Switch	8 "S-0002c902004cdf58"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 31 lmc 0
+[1]	"S-0002c902004ce3c0"[5]		# "Infiniscale-IV Mellanox Technologies" lid 58 4xQDR
+[2]	"S-0002c902004cf580"[2]		# "Infiniscale-IV Mellanox Technologies" lid 23 4xQDR
+[8]	"H-f45214030086f820"[1](f45214030086f821)		# "nodo16 HCA-1" lid 13 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf61b
+switchguid=0x2c902004cf618(2c902004cf618)
+Switch	8 "S-0002c902004cf618"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 18 lmc 0
+[1]	"S-0002c902004cf200"[4]		# "Infiniscale-IV Mellanox Technologies" lid 7 4xQDR
+[2]	"S-0002c902004cdfc0"[6]		# "Infiniscale-IV Mellanox Technologies" lid 83 4xQDR
+[8]	"H-f45214030086f900"[1](f45214030086f901)		# "nodo33 HCA-1" lid 73 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf5cb
+switchguid=0x2c902004cf5c8(2c902004cf5c8)
+Switch	8 "S-0002c902004cf5c8"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 61 lmc 0
+[1]	"S-0002c902004cdff0"[4]		# "Infiniscale-IV Mellanox Technologies" lid 69 4xQDR
+[2]	"S-0002c902004cdfc0"[5]		# "Infiniscale-IV Mellanox Technologies" lid 83 4xQDR
+[8]	"H-e41d2d0300e596e0"[1](e41d2d0300e596e1)		# "nodo27 HCA-1" lid 50 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf60b
+switchguid=0x2c902004cf608(2c902004cf608)
+Switch	8 "S-0002c902004cf608"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 17 lmc 0
+[1]	"S-0002c9020046d300"[4]		# "Infiniscale-IV Mellanox Technologies" lid 6 4xQDR
+[2]	"S-0002c902004cdfc0"[4]		# "Infiniscale-IV Mellanox Technologies" lid 83 4xQDR
+[8]	"H-e41d2d0300e59ed0"[1](e41d2d0300e59ed1)		# "nodo21 HCA-1" lid 46 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf1d3
+switchguid=0x2c902004cf1d0(2c902004cf1d0)
+Switch	8 "S-0002c902004cf1d0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 42 lmc 0
+[1]	"S-0002c902004cf1c0"[4]		# "Infiniscale-IV Mellanox Technologies" lid 59 4xQDR
+[2]	"S-0002c902004cdfc0"[3]		# "Infiniscale-IV Mellanox Technologies" lid 83 4xQDR
+[8]	"H-0002c9030032f040"[1](2c9030032f041)		# "nodo09 HCA-1" lid 75 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf1bb
+switchguid=0x2c902004cf1b8(2c902004cf1b8)
+Switch	8 "S-0002c902004cf1b8"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 54 lmc 0
+[1]	"S-0002c902004ce3c0"[4]		# "Infiniscale-IV Mellanox Technologies" lid 58 4xQDR
+[2]	"S-0002c902004cdfc0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 83 4xQDR
+[8]	"H-0002c9030032f060"[1](2c9030032f061)		# "nodo15 HCA-1" lid 20 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cdfd3
+switchguid=0x2c902004cdfd0(2c902004cdfd0)
+Switch	8 "S-0002c902004cdfd0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 62 lmc 0
+[1]	"S-0002c902004cf200"[3]		# "Infiniscale-IV Mellanox Technologies" lid 7 4xQDR
+[2]	"S-0002c902004cf1d8"[6]		# "Infiniscale-IV Mellanox Technologies" lid 47 4xQDR
+[8]	"H-e41d2d0300e596c0"[1](e41d2d0300e596c1)		# "nodo32 HCA-1" lid 84 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cdfe3
+switchguid=0x2c902004cdfe0(2c902004cdfe0)
+Switch	8 "S-0002c902004cdfe0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 66 lmc 0
+[1]	"S-0002c902004cdff0"[3]		# "Infiniscale-IV Mellanox Technologies" lid 69 4xQDR
+[2]	"S-0002c902004cf1d8"[5]		# "Infiniscale-IV Mellanox Technologies" lid 47 4xQDR
+[8]	"H-e41d2d0300e596d0"[1](e41d2d0300e596d1)		# "nodo26 HCA-1" lid 45 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c90200484ff3
+switchguid=0x2c90200484ff0(2c90200484ff0)
+Switch	8 "S-0002c90200484ff0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 68 lmc 0
+[1]	"S-0002c9020046d300"[3]		# "Infiniscale-IV Mellanox Technologies" lid 6 4xQDR
+[2]	"S-0002c902004cf1d8"[4]		# "Infiniscale-IV Mellanox Technologies" lid 47 4xQDR
+[8]	"H-e41d2d0300e596b0"[1](e41d2d0300e596b1)		# "nodo20 HCA-1" lid 34 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cdf63
+switchguid=0x2c902004cdf60(2c902004cdf60)
+Switch	8 "S-0002c902004cdf60"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 38 lmc 0
+[1]	"S-0002c902004cf1c0"[3]		# "Infiniscale-IV Mellanox Technologies" lid 59 4xQDR
+[2]	"S-0002c902004cf1d8"[3]		# "Infiniscale-IV Mellanox Technologies" lid 47 4xQDR
+[8]	"H-0002c90300335c90"[1](2c90300335c91)		# "nodo08 HCA-1" lid 82 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004850a3
+switchguid=0x2c902004850a0(2c902004850a0)
+Switch	8 "S-0002c902004850a0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 49 lmc 0
+[1]	"S-0002c902004ce3c0"[3]		# "Infiniscale-IV Mellanox Technologies" lid 58 4xQDR
+[2]	"S-0002c902004cf1d8"[2]		# "Infiniscale-IV Mellanox Technologies" lid 47 4xQDR
+[8]	"H-0002c9030032f660"[1](2c9030032f661)		# "nodo14 HCA-1" lid 21 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cdf53
+switchguid=0x2c902004cdf50(2c902004cdf50)
+Switch	8 "S-0002c902004cdf50"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 28 lmc 0
+[1]	"S-0002c902004cf200"[2]		# "Infiniscale-IV Mellanox Technologies" lid 7 4xQDR
+[2]	"S-0002c902004cdf48"[6]		# "Infiniscale-IV Mellanox Technologies" lid 15 4xQDR
+[8]	"H-e41d2d0300e57710"[1](e41d2d0300e57711)		# "nodo31 HCA-1" lid 8 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf603
+switchguid=0x2c902004cf600(2c902004cf600)
+Switch	8 "S-0002c902004cf600"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 11 lmc 0
+[1]	"S-0002c902004cdff0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 69 4xQDR
+[2]	"S-0002c902004cdf48"[5]		# "Infiniscale-IV Mellanox Technologies" lid 15 4xQDR
+[8]	"H-0002c90300335ab0"[1](2c90300335ab1)		# "nodo25 HCA-1" lid 33 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c9020048506b
+switchguid=0x2c90200485068(2c90200485068)
+Switch	8 "S-0002c90200485068"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 43 lmc 0
+[1]	"S-0002c9020046d300"[2]		# "Infiniscale-IV Mellanox Technologies" lid 6 4xQDR
+[2]	"S-0002c902004cdf48"[4]		# "Infiniscale-IV Mellanox Technologies" lid 15 4xQDR
+[8]	"H-e41d2d0300e5a020"[1](e41d2d0300e5a021)		# "nodo19 HCA-1" lid 12 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c9020048d10b
+switchguid=0x2c9020048d108(2c9020048d108)
+Switch	8 "S-0002c9020048d108"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 16 lmc 0
+[1]	"S-0002c902004cf1c0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 59 4xQDR
+[2]	"S-0002c902004cdf48"[3]		# "Infiniscale-IV Mellanox Technologies" lid 15 4xQDR
+[8]	"H-0002c9030032f670"[1](2c9030032f671)		# "nodo07 HCA-1" lid 79 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c90200485023
+switchguid=0x2c90200485020(2c90200485020)
+Switch	8 "S-0002c90200485020"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 22 lmc 0
+[1]	"S-0002c902004ce3c0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 58 4xQDR
+[2]	"S-0002c902004cdf48"[2]		# "Infiniscale-IV Mellanox Technologies" lid 15 4xQDR
+[8]	"H-0002c90300335bf0"[1](2c90300335bf1)		# "nodo13 HCA-1" lid 55 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf203
+switchguid=0x2c902004cf200(2c902004cf200)
+Switch	8 "S-0002c902004cf200"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 7 lmc 0
+[1]	"S-0002c902004850b0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 53 4xQDR
+[2]	"S-0002c902004cdf50"[1]		# "Infiniscale-IV Mellanox Technologies" lid 28 4xQDR
+[3]	"S-0002c902004cdfd0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 62 4xQDR
+[4]	"S-0002c902004cf618"[1]		# "Infiniscale-IV Mellanox Technologies" lid 18 4xQDR
+[5]	"S-0002c902004cf590"[1]		# "Infiniscale-IV Mellanox Technologies" lid 48 4xQDR
+[6]	"S-0002c902004cf588"[1]		# "Infiniscale-IV Mellanox Technologies" lid 44 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cdff3
+switchguid=0x2c902004cdff0(2c902004cdff0)
+Switch	8 "S-0002c902004cdff0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 69 lmc 0
+[1]	"S-0002c902004cf5e8"[1]		# "Infiniscale-IV Mellanox Technologies" lid 67 4xQDR
+[2]	"S-0002c902004cf600"[1]		# "Infiniscale-IV Mellanox Technologies" lid 11 4xQDR
+[3]	"S-0002c902004cdfe0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 66 4xQDR
+[4]	"S-0002c902004cf5c8"[1]		# "Infiniscale-IV Mellanox Technologies" lid 61 4xQDR
+[5]	"S-0002c902004cf5f0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 71 4xQDR
+[6]	"S-0002c902004cf5f8"[1]		# "Infiniscale-IV Mellanox Technologies" lid 88 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c9020046d303
+switchguid=0x2c9020046d300(2c9020046d300)
+Switch	8 "S-0002c9020046d300"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 6 lmc 0
+[1]	"S-0002c902004cf1f0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 70 4xQDR
+[2]	"S-0002c90200485068"[1]		# "Infiniscale-IV Mellanox Technologies" lid 43 4xQDR
+[3]	"S-0002c90200484ff0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 68 4xQDR
+[4]	"S-0002c902004cf608"[1]		# "Infiniscale-IV Mellanox Technologies" lid 17 4xQDR
+[5]	"S-0002c902004cf248"[1]		# "Infiniscale-IV Mellanox Technologies" lid 26 4xQDR
+[6]	"S-0002c902004cf240"[1]		# "Infiniscale-IV Mellanox Technologies" lid 24 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf1c3
+switchguid=0x2c902004cf1c0(2c902004cf1c0)
+Switch	8 "S-0002c902004cf1c0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 59 lmc 0
+[1]	"S-0002c9020046d2c8"[1]		# "Infiniscale-IV Mellanox Technologies" lid 60 4xQDR
+[2]	"S-0002c9020048d108"[1]		# "Infiniscale-IV Mellanox Technologies" lid 16 4xQDR
+[3]	"S-0002c902004cdf60"[1]		# "Infiniscale-IV Mellanox Technologies" lid 38 4xQDR
+[4]	"S-0002c902004cf1d0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 42 4xQDR
+[5]	"S-0002c902004cf598"[1]		# "Infiniscale-IV Mellanox Technologies" lid 25 4xQDR
+[6]	"S-0002c902004cdfe8"[1]		# "Infiniscale-IV Mellanox Technologies" lid 2 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004ce3c3
+switchguid=0x2c902004ce3c0(2c902004ce3c0)
+Switch	8 "S-0002c902004ce3c0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 58 lmc 0
+[1]	"S-0002c902004cf5a8"[1]		# "Infiniscale-IV Mellanox Technologies" lid 52 4xQDR
+[2]	"S-0002c90200485020"[1]		# "Infiniscale-IV Mellanox Technologies" lid 22 4xQDR
+[3]	"S-0002c902004850a0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 49 4xQDR
+[4]	"S-0002c902004cf1b8"[1]		# "Infiniscale-IV Mellanox Technologies" lid 54 4xQDR
+[5]	"S-0002c902004cdf58"[1]		# "Infiniscale-IV Mellanox Technologies" lid 31 4xQDR
+[6]	"S-0002c902004cdfd8"[1]		# "Infiniscale-IV Mellanox Technologies" lid 64 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf1eb
+switchguid=0x2c902004cf1e8(2c902004cf1e8)
+Switch	8 "S-0002c902004cf1e8"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 87 lmc 0
+[1]	"S-0002c902004cf610"[2]		# "Infiniscale-IV Mellanox Technologies" lid 5 4xQDR
+[2]	"S-0002c902004cdfd8"[2]		# "Infiniscale-IV Mellanox Technologies" lid 64 4xQDR
+[3]	"S-0002c902004cdfe8"[2]		# "Infiniscale-IV Mellanox Technologies" lid 2 4xQDR
+[4]	"S-0002c902004cf240"[2]		# "Infiniscale-IV Mellanox Technologies" lid 24 4xQDR
+[5]	"S-0002c902004cf5f8"[2]		# "Infiniscale-IV Mellanox Technologies" lid 88 4xQDR
+[6]	"S-0002c902004cf588"[2]		# "Infiniscale-IV Mellanox Technologies" lid 44 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf583
+switchguid=0x2c902004cf580(2c902004cf580)
+Switch	8 "S-0002c902004cf580"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 23 lmc 0
+[1]	"S-0002c902004cdfa0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 27 4xQDR
+[2]	"S-0002c902004cdf58"[2]		# "Infiniscale-IV Mellanox Technologies" lid 31 4xQDR
+[3]	"S-0002c902004cf598"[2]		# "Infiniscale-IV Mellanox Technologies" lid 25 4xQDR
+[4]	"S-0002c902004cf248"[2]		# "Infiniscale-IV Mellanox Technologies" lid 26 4xQDR
+[5]	"S-0002c902004cf5f0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 71 4xQDR
+[6]	"S-0002c902004cf590"[2]		# "Infiniscale-IV Mellanox Technologies" lid 48 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cdfc3
+switchguid=0x2c902004cdfc0(2c902004cdfc0)
+Switch	8 "S-0002c902004cdfc0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 83 lmc 0
+[1]	"S-0002c902004cf5b8"[2]		# "Infiniscale-IV Mellanox Technologies" lid 36 4xQDR
+[2]	"S-0002c902004cf1b8"[2]		# "Infiniscale-IV Mellanox Technologies" lid 54 4xQDR
+[3]	"S-0002c902004cf1d0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 42 4xQDR
+[4]	"S-0002c902004cf608"[2]		# "Infiniscale-IV Mellanox Technologies" lid 17 4xQDR
+[5]	"S-0002c902004cf5c8"[2]		# "Infiniscale-IV Mellanox Technologies" lid 61 4xQDR
+[6]	"S-0002c902004cf618"[2]		# "Infiniscale-IV Mellanox Technologies" lid 18 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf1db
+switchguid=0x2c902004cf1d8(2c902004cf1d8)
+Switch	8 "S-0002c902004cf1d8"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 47 lmc 0
+[1]	"S-0002c902004cf5d0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 63 4xQDR
+[2]	"S-0002c902004850a0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 49 4xQDR
+[3]	"S-0002c902004cdf60"[2]		# "Infiniscale-IV Mellanox Technologies" lid 38 4xQDR
+[4]	"S-0002c90200484ff0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 68 4xQDR
+[5]	"S-0002c902004cdfe0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 66 4xQDR
+[6]	"S-0002c902004cdfd0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 62 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cdf4b
+switchguid=0x2c902004cdf48(2c902004cdf48)
+Switch	8 "S-0002c902004cdf48"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 15 lmc 0
+[1]	"S-0002c9020048d0e0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 65 4xQDR
+[2]	"S-0002c90200485020"[2]		# "Infiniscale-IV Mellanox Technologies" lid 22 4xQDR
+[3]	"S-0002c9020048d108"[2]		# "Infiniscale-IV Mellanox Technologies" lid 16 4xQDR
+[4]	"S-0002c90200485068"[2]		# "Infiniscale-IV Mellanox Technologies" lid 43 4xQDR
+[5]	"S-0002c902004cf600"[2]		# "Infiniscale-IV Mellanox Technologies" lid 11 4xQDR
+[6]	"S-0002c902004cdf50"[2]		# "Infiniscale-IV Mellanox Technologies" lid 28 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004850b3
+switchguid=0x2c902004850b0(2c902004850b0)
+Switch	8 "S-0002c902004850b0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 53 lmc 0
+[1]	"S-0002c902004cf200"[1]		# "Infiniscale-IV Mellanox Technologies" lid 7 4xQDR
+[2]	"S-0002c902004cf5b0"[6]		# "Infiniscale-IV Mellanox Technologies" lid 32 4xQDR
+[8]	"H-e41d2d0300e578c0"[1](e41d2d0300e578c1)		# "nodo30 HCA-1" lid 39 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf5eb
+switchguid=0x2c902004cf5e8(2c902004cf5e8)
+Switch	8 "S-0002c902004cf5e8"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 67 lmc 0
+[1]	"S-0002c902004cdff0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 69 4xQDR
+[2]	"S-0002c902004cf5b0"[5]		# "Infiniscale-IV Mellanox Technologies" lid 32 4xQDR
+[8]	"H-e41d2d0300e59960"[1](e41d2d0300e59961)		# "nodo24 HCA-1" lid 19 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf1f3
+switchguid=0x2c902004cf1f0(2c902004cf1f0)
+Switch	8 "S-0002c902004cf1f0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 70 lmc 0
+[1]	"S-0002c9020046d300"[1]		# "Infiniscale-IV Mellanox Technologies" lid 6 4xQDR
+[2]	"S-0002c902004cf5b0"[4]		# "Infiniscale-IV Mellanox Technologies" lid 32 4xQDR
+[8]	"H-e41d2d0300e59700"[1](e41d2d0300e59701)		# "nodo18 HCA-1" lid 4 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c9020046d2cb
+switchguid=0x2c9020046d2c8(2c9020046d2c8)
+Switch	8 "S-0002c9020046d2c8"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 60 lmc 0
+[1]	"S-0002c902004cf1c0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 59 4xQDR
+[2]	"S-0002c902004cf5b0"[3]		# "Infiniscale-IV Mellanox Technologies" lid 32 4xQDR
+[8]	"H-0002c9030032f650"[1](2c9030032f651)		# "nodo06 HCA-1" lid 77 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf5ab
+switchguid=0x2c902004cf5a8(2c902004cf5a8)
+Switch	8 "S-0002c902004cf5a8"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 52 lmc 0
+[1]	"S-0002c902004ce3c0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 58 4xQDR
+[2]	"S-0002c902004cf5b0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 32 4xQDR
+[8]	"H-0002c9030032efe0"[1](2c9030032efe1)		# "nodo12 HCA-1" lid 86 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf613
+switchguid=0x2c902004cf610(2c902004cf610)
+Switch	8 "S-0002c902004cf610"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 5 lmc 0
+[1]	"S-0002c902004cf5a0"[6]		# "Infiniscale-IV Mellanox Technologies" lid 51 4xQDR
+[2]	"S-0002c902004cf1e8"[1]		# "Infiniscale-IV Mellanox Technologies" lid 87 4xQDR
+[8]	"H-e41d2d0300e57620"[1](e41d2d0300e57621)		# "nodo05 HCA-1" lid 74 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cdfa3
+switchguid=0x2c902004cdfa0(2c902004cdfa0)
+Switch	8 "S-0002c902004cdfa0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 27 lmc 0
+[1]	"S-0002c902004cf5a0"[5]		# "Infiniscale-IV Mellanox Technologies" lid 51 4xQDR
+[2]	"S-0002c902004cf580"[1]		# "Infiniscale-IV Mellanox Technologies" lid 23 4xQDR
+[8]	"H-0002c90300335c80"[1](2c90300335c81)		# "nodo04 HCA-1" lid 80 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf5bb
+switchguid=0x2c902004cf5b8(2c902004cf5b8)
+Switch	8 "S-0002c902004cf5b8"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 36 lmc 0
+[1]	"S-0002c902004cf5a0"[4]		# "Infiniscale-IV Mellanox Technologies" lid 51 4xQDR
+[2]	"S-0002c902004cdfc0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 83 4xQDR
+[8]	"H-0002c90300335ae0"[1](2c90300335ae1)		# "nodo03 HCA-1" lid 1 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf5d3
+switchguid=0x2c902004cf5d0(2c902004cf5d0)
+Switch	8 "S-0002c902004cf5d0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 63 lmc 0
+[1]	"S-0002c902004cf5a0"[3]		# "Infiniscale-IV Mellanox Technologies" lid 51 4xQDR
+[2]	"S-0002c902004cf1d8"[1]		# "Infiniscale-IV Mellanox Technologies" lid 47 4xQDR
+[8]	"H-0002c90300335ad0"[1](2c90300335ad1)		# "nodo02 HCA-1" lid 85 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c9020048d0e3
+switchguid=0x2c9020048d0e0(2c9020048d0e0)
+Switch	8 "S-0002c9020048d0e0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 65 lmc 0
+[1]	"S-0002c902004cf5a0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 51 4xQDR
+[2]	"S-0002c902004cdf48"[1]		# "Infiniscale-IV Mellanox Technologies" lid 15 4xQDR
+[8]	"H-0002c9030032f680"[1](2c9030032f681)		# "nodo01 HCA-1" lid 81 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf5b3
+switchguid=0x2c902004cf5b0(2c902004cf5b0)
+Switch	8 "S-0002c902004cf5b0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 32 lmc 0
+[1]	"S-0002c9020046d360"[2]		# "Infiniscale-IV Mellanox Technologies" lid 37 4xQDR
+[2]	"S-0002c902004cf5a8"[2]		# "Infiniscale-IV Mellanox Technologies" lid 52 4xQDR
+[3]	"S-0002c9020046d2c8"[2]		# "Infiniscale-IV Mellanox Technologies" lid 60 4xQDR
+[4]	"S-0002c902004cf1f0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 70 4xQDR
+[5]	"S-0002c902004cf5e8"[2]		# "Infiniscale-IV Mellanox Technologies" lid 67 4xQDR
+[6]	"S-0002c902004850b0"[2]		# "Infiniscale-IV Mellanox Technologies" lid 53 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c902004cf5a3
+switchguid=0x2c902004cf5a0(2c902004cf5a0)
+Switch	8 "S-0002c902004cf5a0"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 51 lmc 0
+[1]	"S-0002c9020046d360"[1]		# "Infiniscale-IV Mellanox Technologies" lid 37 4xQDR
+[2]	"S-0002c9020048d0e0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 65 4xQDR
+[3]	"S-0002c902004cf5d0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 63 4xQDR
+[4]	"S-0002c902004cf5b8"[1]		# "Infiniscale-IV Mellanox Technologies" lid 36 4xQDR
+[5]	"S-0002c902004cdfa0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 27 4xQDR
+[6]	"S-0002c902004cf610"[1]		# "Infiniscale-IV Mellanox Technologies" lid 5 4xQDR
+
+vendid=0x2c9
+devid=0xbd36
+sysimgguid=0x2c9020046d363
+switchguid=0x2c9020046d360(2c9020046d360)
+Switch	8 "S-0002c9020046d360"		# "Infiniscale-IV Mellanox Technologies" base port 0 lid 37 lmc 0
+[1]	"S-0002c902004cf5a0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 51 4xQDR
+[2]	"S-0002c902004cf5b0"[1]		# "Infiniscale-IV Mellanox Technologies" lid 32 4xQDR
+[8]	"H-0002c90300335a70"[1](2c90300335a71)		# "nodo00 HCA-1" lid 72 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e578f3
+caguid=0xe41d2d0300e578f0
+Ca	2 "H-e41d2d0300e578f0"		# "nodo35 HCA-1"
+[1](e41d2d0300e578f1)	"S-0002c902004cf588"[8]		# lid 56 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 44 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e596f3
+caguid=0xe41d2d0300e596f0
+Ca	2 "H-e41d2d0300e596f0"		# "nodo29 HCA-1"
+[1](e41d2d0300e596f1)	"S-0002c902004cf5f8"[8]		# lid 57 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 88 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e59ec3
+caguid=0xe41d2d0300e59ec0
+Ca	2 "H-e41d2d0300e59ec0"		# "nodo23 HCA-1"
+[1](e41d2d0300e59ec1)	"S-0002c902004cf240"[8]		# lid 41 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 24 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c90300335a63
+caguid=0x2c90300335a60
+Ca	2 "H-0002c90300335a60"		# "nodo11 HCA-1"
+[1](2c90300335a61)	"S-0002c902004cdfe8"[8]		# lid 78 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 2 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e595a3
+caguid=0xe41d2d0300e595a0
+Ca	2 "H-e41d2d0300e595a0"		# "nodo17 HCA-1"
+[1](e41d2d0300e595a1)	"S-0002c902004cdfd8"[8]		# lid 30 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 64 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e57913
+caguid=0xe41d2d0300e57910
+Ca	2 "H-e41d2d0300e57910"		# "nodo34 mlx4_0"
+[1](e41d2d0300e57911)	"S-0002c902004cf590"[8]		# lid 9 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 48 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e5a6b3
+caguid=0xe41d2d0300e5a6b0
+Ca	2 "H-e41d2d0300e5a6b0"		# "nodo28 HCA-1"
+[1](e41d2d0300e5a6b1)	"S-0002c902004cf5f0"[8]		# lid 35 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 71 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e59713
+caguid=0xe41d2d0300e59710
+Ca	2 "H-e41d2d0300e59710"		# "nodo22 HCA-1"
+[1](e41d2d0300e59711)	"S-0002c902004cf248"[8]		# lid 10 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 26 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c9030032f643
+caguid=0x2c9030032f640
+Ca	2 "H-0002c9030032f640"		# "nodo10 HCA-1"
+[1](2c9030032f641)	"S-0002c902004cf598"[8]		# lid 76 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 25 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xf45214030086f823
+caguid=0xf45214030086f820
+Ca	2 "H-f45214030086f820"		# "nodo16 HCA-1"
+[1](f45214030086f821)	"S-0002c902004cdf58"[8]		# lid 13 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 31 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xf45214030086f903
+caguid=0xf45214030086f900
+Ca	2 "H-f45214030086f900"		# "nodo33 HCA-1"
+[1](f45214030086f901)	"S-0002c902004cf618"[8]		# lid 73 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 18 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e596e3
+caguid=0xe41d2d0300e596e0
+Ca	2 "H-e41d2d0300e596e0"		# "nodo27 HCA-1"
+[1](e41d2d0300e596e1)	"S-0002c902004cf5c8"[8]		# lid 50 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 61 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e59ed3
+caguid=0xe41d2d0300e59ed0
+Ca	2 "H-e41d2d0300e59ed0"		# "nodo21 HCA-1"
+[1](e41d2d0300e59ed1)	"S-0002c902004cf608"[8]		# lid 46 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 17 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c9030032f043
+caguid=0x2c9030032f040
+Ca	2 "H-0002c9030032f040"		# "nodo09 HCA-1"
+[1](2c9030032f041)	"S-0002c902004cf1d0"[8]		# lid 75 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 42 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c9030032f063
+caguid=0x2c9030032f060
+Ca	2 "H-0002c9030032f060"		# "nodo15 HCA-1"
+[1](2c9030032f061)	"S-0002c902004cf1b8"[8]		# lid 20 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 54 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e596c3
+caguid=0xe41d2d0300e596c0
+Ca	2 "H-e41d2d0300e596c0"		# "nodo32 HCA-1"
+[1](e41d2d0300e596c1)	"S-0002c902004cdfd0"[8]		# lid 84 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 62 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e596d3
+caguid=0xe41d2d0300e596d0
+Ca	2 "H-e41d2d0300e596d0"		# "nodo26 HCA-1"
+[1](e41d2d0300e596d1)	"S-0002c902004cdfe0"[8]		# lid 45 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 66 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e596b3
+caguid=0xe41d2d0300e596b0
+Ca	2 "H-e41d2d0300e596b0"		# "nodo20 HCA-1"
+[1](e41d2d0300e596b1)	"S-0002c90200484ff0"[8]		# lid 34 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 68 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c90300335c93
+caguid=0x2c90300335c90
+Ca	2 "H-0002c90300335c90"		# "nodo08 HCA-1"
+[1](2c90300335c91)	"S-0002c902004cdf60"[8]		# lid 82 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 38 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c9030032f663
+caguid=0x2c9030032f660
+Ca	2 "H-0002c9030032f660"		# "nodo14 HCA-1"
+[1](2c9030032f661)	"S-0002c902004850a0"[8]		# lid 21 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 49 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e57713
+caguid=0xe41d2d0300e57710
+Ca	2 "H-e41d2d0300e57710"		# "nodo31 HCA-1"
+[1](e41d2d0300e57711)	"S-0002c902004cdf50"[8]		# lid 8 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 28 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c90300335ab3
+caguid=0x2c90300335ab0
+Ca	2 "H-0002c90300335ab0"		# "nodo25 HCA-1"
+[1](2c90300335ab1)	"S-0002c902004cf600"[8]		# lid 33 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 11 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e5a023
+caguid=0xe41d2d0300e5a020
+Ca	2 "H-e41d2d0300e5a020"		# "nodo19 HCA-1"
+[1](e41d2d0300e5a021)	"S-0002c90200485068"[8]		# lid 12 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 43 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c9030032f673
+caguid=0x2c9030032f670
+Ca	2 "H-0002c9030032f670"		# "nodo07 HCA-1"
+[1](2c9030032f671)	"S-0002c9020048d108"[8]		# lid 79 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 16 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c90300335bf3
+caguid=0x2c90300335bf0
+Ca	2 "H-0002c90300335bf0"		# "nodo13 HCA-1"
+[1](2c90300335bf1)	"S-0002c90200485020"[8]		# lid 55 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 22 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e578c3
+caguid=0xe41d2d0300e578c0
+Ca	2 "H-e41d2d0300e578c0"		# "nodo30 HCA-1"
+[1](e41d2d0300e578c1)	"S-0002c902004850b0"[8]		# lid 39 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 53 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e59963
+caguid=0xe41d2d0300e59960
+Ca	2 "H-e41d2d0300e59960"		# "nodo24 HCA-1"
+[1](e41d2d0300e59961)	"S-0002c902004cf5e8"[8]		# lid 19 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 67 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e59703
+caguid=0xe41d2d0300e59700
+Ca	2 "H-e41d2d0300e59700"		# "nodo18 HCA-1"
+[1](e41d2d0300e59701)	"S-0002c902004cf1f0"[8]		# lid 4 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 70 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c9030032f653
+caguid=0x2c9030032f650
+Ca	2 "H-0002c9030032f650"		# "nodo06 HCA-1"
+[1](2c9030032f651)	"S-0002c9020046d2c8"[8]		# lid 77 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 60 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c9030032efe3
+caguid=0x2c9030032efe0
+Ca	2 "H-0002c9030032efe0"		# "nodo12 HCA-1"
+[1](2c9030032efe1)	"S-0002c902004cf5a8"[8]		# lid 86 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 52 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0xe41d2d0300e57623
+caguid=0xe41d2d0300e57620
+Ca	2 "H-e41d2d0300e57620"		# "nodo05 HCA-1"
+[1](e41d2d0300e57621)	"S-0002c902004cf610"[8]		# lid 74 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 5 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c90300335c83
+caguid=0x2c90300335c80
+Ca	2 "H-0002c90300335c80"		# "nodo04 HCA-1"
+[1](2c90300335c81)	"S-0002c902004cdfa0"[8]		# lid 80 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 27 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c90300335ae3
+caguid=0x2c90300335ae0
+Ca	2 "H-0002c90300335ae0"		# "nodo03 HCA-1"
+[1](2c90300335ae1)	"S-0002c902004cf5b8"[8]		# lid 1 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 36 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c90300335ad3
+caguid=0x2c90300335ad0
+Ca	2 "H-0002c90300335ad0"		# "nodo02 HCA-1"
+[1](2c90300335ad1)	"S-0002c902004cf5d0"[8]		# lid 85 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 63 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c9030032f683
+caguid=0x2c9030032f680
+Ca	2 "H-0002c9030032f680"		# "nodo01 HCA-1"
+[1](2c9030032f681)	"S-0002c9020048d0e0"[8]		# lid 81 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 65 4xQDR
+
+vendid=0x2c9
+devid=0x1003
+sysimgguid=0x2c90300335a73
+caguid=0x2c90300335a70
+Ca	2 "H-0002c90300335a70"		# "nodo00 HCA-1"
+[1](2c90300335a71)	"S-0002c9020046d360"[8]		# lid 72 lmc 0 "Infiniscale-IV Mellanox Technologies" lid 37 4xQDR
